@@ -1,10 +1,9 @@
 <?php
-// Força o PHP a exibir erros em vez de dar tela branca
+// Força o PHP a exibir erros em vez de dar tela branca <---
 ini_set('display_errors', 1);
 ini_set('display_startup_errors', 1);
 error_reporting(E_ALL);
 
-// Conecta com o banco
 require_once 'conexao.php';
 
 $mensagem = '';
@@ -70,4 +69,4 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </form>
 
 </body>
-</html>
+</html> 

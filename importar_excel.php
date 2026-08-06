@@ -29,7 +29,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['arquivo_csv'])) {
     }
 }
 ?>
-
+j
 <h2>Teste Backend: Importar CSV/Excel</h2>
 <form method="POST" enctype="multipart/form-data">
     <input type="file" name="arquivo_csv" accept=".csv" required><br><br>

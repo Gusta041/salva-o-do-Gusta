@@ -13,7 +13,7 @@ if (!isset($_SESSION['usuario_id'])) {
 <head>
     <meta charset="UTF-8">
     <title>Painel de Testes - Moneyball</title>
-</head>
+</head> 
 <body>
     <h1>Bem-vindo, <?php echo $_SESSION['usuario_nome']; ?>!</h1>
     <p>Seu nível de acesso é: <strong><?php echo $_SESSION['usuario_tipo']; ?></strong></p>
